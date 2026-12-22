@@ -654,7 +654,10 @@
             "repos": [
                 "ietf-wg-scitt/draft-ietf-scitt-architecture",
 		"ietf-wg-scitt/draft-ietf-scitt-scrapi",
-                "ietf-wg-scitt/draft-ietf-scitt-software-use-cases"
+                "ietf-wg-scitt/draft-ietf-scitt-software-use-cases",
+				"ietf-wg-scitt/draft-ietf-scitt-receipts-ccf-profile",
+				"ietf-wg-scitt/draft-ietf-scitt-receipts-mmr-profile",
+				"ietf-wg-scitt/examples"
             ],
             "topic": "SCITT Weekly GitHub Activity Summary"
         }
